@@ -145,3 +145,6 @@ dist
 
 # The output files
 output
+
+# The output skills bundled files
+skills/**/index.js
